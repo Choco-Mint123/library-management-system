@@ -1,0 +1,6 @@
+com\library\model\Book.class
+com\library\model\Member.class
+com\library\util\HibernateUtil.class
+com\library\bean\LibraryBean.class
+com\library\model\BorrowTransaction.class
+com\library\dao\LibraryDAO.class
